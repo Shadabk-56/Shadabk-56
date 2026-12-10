@@ -123,10 +123,11 @@ A forest management system project.
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Shadabk-56&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shadabk-56&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-  <br>
   <img src="https://streak-stats.demolab.com?user=Shadabk-56&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <br><br>
+  <img src="https://img.shields.io/github/followers/Shadabk-56?style=for-the-badge&logo=github&label=Followers" alt="followers" />
+  <img src="https://img.shields.io/github/languages/top/Shadabk-56/Urban-Air-Quality-ML-Pipeline?style=for-the-badge&label=Top%20language" alt="top language" />
+  <img src="https://img.shields.io/github/last-commit/Shadabk-56/Urban-Air-Quality-ML-Pipeline?style=for-the-badge&label=Last%20commit" alt="last commit" />
 </div>
 
 ---
